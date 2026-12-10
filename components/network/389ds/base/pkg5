@@ -1,5 +1,6 @@
 {
     "dependencies": [
+        "SUNWcs",
         "database/lmdb",
         "developer/icu",
         "library/icu-79",
@@ -11,7 +12,6 @@
         "library/security/openssl",
         "library/security/openssl-3",
         "library/zlib",
-        "runtime/perl",
         "runtime/python-39",
         "service/picl",
         "service/security/kerberos-5",
